@@ -77,8 +77,6 @@ em{font-style:normal}
   letter-spacing:-.078em; line-height:.86; padding-right:.08em}
 .full-title{margin:26px 0 0; max-width:34ch; color:var(--ink); font-size:clamp(20px,1.9vw,28px);
   font-weight:600; letter-spacing:-.025em; line-height:1.3; text-wrap:balance}
-.hero-claim{margin:18px 0 0; max-width:46ch; color:var(--body); font-size:clamp(16px,1.25vw,19px); font-weight:500; line-height:1.6}
-.hero-claim b{color:var(--ink); font-weight:600}
 .authors{margin:30px 0 0; color:var(--ink); font-size:16px; font-weight:600; line-height:1.7}
 .authors span{white-space:nowrap}
 .authors a{color:inherit; border-bottom-color:var(--line-strong)}
@@ -411,9 +409,7 @@ section.tint .wall-fade{background:linear-gradient(180deg,rgba(241,243,242,0),#f
   .lightbox video{max-height:64vh}
 }
 
-/* ---------- GROOVE mascot beside the wordmark ---------- */
-.brand-row{display:flex; align-items:flex-end; gap:clamp(12px,2vw,24px); margin-top:0}
-.brand-row .brand-hero{margin-top:0}
-.mascot{flex:none; width:clamp(84px,9vw,140px); height:auto; display:block}
-@media (prefers-reduced-motion:no-preference){.mascot{animation:enter 1.1s .1s var(--ease-out-brand) both}}
-@media(max-width:420px){.brand-row{gap:10px} .mascot{width:64px} .brand-row .brand-hero{font-size:clamp(52px,16.5vw,70px)}}
+/* ---------- H-05: icon left of the wordmark (System 0.5 reference) ---------- */
+.brand-hero{margin-top:0}  /* no kicker above (author decision, H-02 exception) */
+.brand-hero > span{white-space:nowrap}
+.brand-hero .brand-icon{display:inline-block; width:.8em; height:.8em; margin-right:.16em; vertical-align:-.04em; border-radius:.2em}
