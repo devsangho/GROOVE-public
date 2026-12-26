@@ -25,7 +25,7 @@ L 464.073 270.507063
 L 464.073 0 
 L 0 0 
 z
-" style="fill: #ffffff"/>
+" style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
@@ -34,126 +34,126 @@ L 462.633 246.265656
 L 462.633 13.417656 
 L 63.105 13.417656 
 z
-" style="fill: #ffffff"/>
+" style="fill: none"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <path d="M 63.105 246.265656 
 L 63.105 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #ff3b30; stroke-width: 1.4; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="63.105" y="256.264094" transform="rotate(-0 63.105 256.264094)">0</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; font-weight: 700; fill: #ff7a72" x="63.105" y="256.264094" transform="rotate(-0 63.105 256.264094)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
       <path d="M 141.443824 246.265656 
 L 141.443824 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="141.443824" y="256.264094" transform="rotate(-0 141.443824 256.264094)">10</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="141.443824" y="256.264094" transform="rotate(-0 141.443824 256.264094)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
       <path d="M 219.782647 246.265656 
 L 219.782647 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="219.782647" y="256.264094" transform="rotate(-0 219.782647 256.264094)">20</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="219.782647" y="256.264094" transform="rotate(-0 219.782647 256.264094)">20</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
       <path d="M 298.121471 246.265656 
 L 298.121471 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="298.121471" y="256.264094" transform="rotate(-0 298.121471 256.264094)">30</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="298.121471" y="256.264094" transform="rotate(-0 298.121471 256.264094)">30</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
       <path d="M 376.460294 246.265656 
 L 376.460294 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="376.460294" y="256.264094" transform="rotate(-0 376.460294 256.264094)">40</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="376.460294" y="256.264094" transform="rotate(-0 376.460294 256.264094)">40</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
       <path d="M 454.799118 246.265656 
 L 454.799118 13.417656 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="454.799118" y="256.264094" transform="rotate(-0 454.799118 256.264094)">50</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="454.799118" y="256.264094" transform="rotate(-0 454.799118 256.264094)">50</text>
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 8px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #3b434e" x="262.869" y="267.490813" transform="rotate(-0 262.869 267.490813)">Executed-EEF jerk reduction from raw (%)</text>
+     <text style="font-size: 8px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #f4f3f0" x="262.869" y="267.490813" transform="rotate(-0 262.869 267.490813)">Executed-EEF jerk reduction from raw (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_13"/>
      <g id="text_8">
-      <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #3f5876" x="58.105" y="37.084875" transform="rotate(-0 58.105 37.084875)">GROOVE</text>
+      <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #3b8bff" x="58.105" y="37.084875" transform="rotate(-0 58.105 37.084875)">GROOVE</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_14"/>
      <g id="text_9">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="65.308875" transform="rotate(-0 58.105 65.308875)">RTC</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="65.308875" transform="rotate(-0 58.105 65.308875)">RTC</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_15"/>
      <g id="text_10">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="93.591937" transform="rotate(-0 58.105 93.591937)">SEAM (λ=.05)</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="93.591937" transform="rotate(-0 58.105 93.591937)">SEAM (λ=.05)</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_16"/>
      <g id="text_11">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="121.815937" transform="rotate(-0 58.105 121.815937)">SEAM (λ=.10)</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="121.815937" transform="rotate(-0 58.105 121.815937)">SEAM (λ=.10)</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_17"/>
      <g id="text_12">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="150.039937" transform="rotate(-0 58.105 150.039937)">SEAM (λ=.20)</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="150.039937" transform="rotate(-0 58.105 150.039937)">SEAM (λ=.20)</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_18"/>
      <g id="text_13">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="178.204875" transform="rotate(-0 58.105 178.204875)">POTR</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="178.204875" transform="rotate(-0 58.105 178.204875)">POTR</text>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_19"/>
      <g id="text_14">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="206.487937" transform="rotate(-0 58.105 206.487937)">Overlap ensemble</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="206.487937" transform="rotate(-0 58.105 206.487937)">Overlap ensemble</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_20"/>
      <g id="text_15">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="58.105" y="234.711938" transform="rotate(-0 58.105 234.711938)">LiPo-QP adapter</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="58.105" y="234.711938" transform="rotate(-0 58.105 234.711938)">LiPo-QP adapter</text>
      </g>
     </g>
    </g>
@@ -163,7 +163,7 @@ L 321.779795 25.553976
 L 321.779795 34.021176 
 L 63.105 34.021176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #3f5876"/>
+" clip-path="url(#pf7d498e466)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-bar-translation-1">
     <path d="M 63.105 53.777976 
@@ -171,7 +171,7 @@ L 113.006831 53.777976
 L 113.006831 62.245176 
 L 63.105 62.245176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-2">
     <path d="M 63.105 82.001976 
@@ -179,7 +179,7 @@ L 145.752459 82.001976
 L 145.752459 90.469176 
 L 63.105 90.469176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-3">
     <path d="M 63.105 110.225976 
@@ -187,7 +187,7 @@ L 199.492892 110.225976
 L 199.492892 118.693176 
 L 63.105 118.693176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-4">
     <path d="M 63.105 138.449976 
@@ -195,7 +195,7 @@ L 235.842106 138.449976
 L 235.842106 146.917176 
 L 63.105 146.917176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-5">
     <path d="M 63.105 166.673976 
@@ -203,7 +203,7 @@ L 148.650995 166.673976
 L 148.650995 175.141176 
 L 63.105 175.141176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-6">
     <path d="M 63.105 194.897976 
@@ -211,7 +211,7 @@ L 206.386708 194.897976
 L 206.386708 203.365176 
 L 63.105 203.365176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-translation-7">
     <path d="M 63.105 223.121976 
@@ -219,7 +219,7 @@ L 148.024285 223.121976
 L 148.024285 231.589176 
 L 63.105 231.589176 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #8b939e"/>
+" clip-path="url(#pf7d498e466)" style="fill: #6b6a70"/>
    </g>
    <g id="chart-bar-rotation-0">
     <path d="M 63.105 35.150136 
@@ -227,7 +227,7 @@ L 403.252172 35.150136
 L 403.252172 43.617336 
 L 63.105 43.617336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #778daa"/>
+" clip-path="url(#pf7d498e466)" style="fill: #2a66c8"/>
    </g>
    <g id="chart-bar-rotation-1">
     <path d="M 63.105 63.374136 
@@ -235,7 +235,7 @@ L 121.545762 63.374136
 L 121.545762 71.841336 
 L 63.105 71.841336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-2">
     <path d="M 63.105 91.598136 
@@ -243,7 +243,7 @@ L 169.959155 91.598136
 L 169.959155 100.065336 
 L 63.105 100.065336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-3">
     <path d="M 63.105 119.822136 
@@ -251,7 +251,7 @@ L 230.593405 119.822136
 L 230.593405 128.289336 
 L 63.105 128.289336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-4">
     <path d="M 63.105 148.046136 
@@ -259,7 +259,7 @@ L 266.394247 148.046136
 L 266.394247 156.513336 
 L 63.105 156.513336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-5">
     <path d="M 63.105 176.270136 
@@ -267,7 +267,7 @@ L 165.180487 176.270136
 L 165.180487 184.737336 
 L 63.105 184.737336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-6">
     <path d="M 63.105 204.494136 
@@ -275,7 +275,7 @@ L 232.551875 204.494136
 L 232.551875 212.961336 
 L 63.105 212.961336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-bar-rotation-7">
     <path d="M 63.105 232.718136 
@@ -283,165 +283,165 @@ L 127.107819 232.718136
 L 127.107819 241.185336 
 L 63.105 241.185336 
 z
-" clip-path="url(#pf7d498e466)" style="fill: #c3c9d1"/>
+" clip-path="url(#pf7d498e466)" style="fill: #46454b"/>
    </g>
    <g id="chart-detail-translation-2">
     <path d="M 306.112031 29.787576 
 L 337.055866 29.787576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 100.159264 58.011576 
 L 124.287621 58.011576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 133.923296 86.235576 
 L 156.798233 86.235576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 186.802002 114.459576 
 L 211.478732 114.459576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 221.897795 142.683576 
 L 249.629739 142.683576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 136.116784 170.907576 
 L 160.401819 170.907576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 194.165852 199.131576 
 L 217.902515 199.131576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 132.121504 227.355576 
 L 163.143678 227.355576 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
    </g>
    <g id="chart-detail-translation-0">
     <defs>
      <path id="m4a33422399" d="M 0 3 
 L 0 -3 
-" style="stroke: #3b434e"/>
+" style="stroke: #f4f3f0"/>
     </defs>
     <g clip-path="url(#pf7d498e466)">
-     <use xlink:href="#m4a33422399" x="306.112031" y="29.787576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="100.159264" y="58.011576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="133.923296" y="86.235576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="186.802002" y="114.459576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="221.897795" y="142.683576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="136.116784" y="170.907576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="194.165852" y="199.131576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="132.121504" y="227.355576" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="306.112031" y="29.787576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="100.159264" y="58.011576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="133.923296" y="86.235576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="186.802002" y="114.459576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="221.897795" y="142.683576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="136.116784" y="170.907576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="194.165852" y="199.131576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="132.121504" y="227.355576" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="chart-detail-translation-1">
     <g clip-path="url(#pf7d498e466)">
-     <use xlink:href="#m4a33422399" x="337.055866" y="29.787576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="124.287621" y="58.011576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="156.798233" y="86.235576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="211.478732" y="114.459576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="249.629739" y="142.683576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="160.401819" y="170.907576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="217.902515" y="199.131576" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="163.143678" y="227.355576" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="337.055866" y="29.787576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="124.287621" y="58.011576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="156.798233" y="86.235576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="211.478732" y="114.459576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="249.629739" y="142.683576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="160.401819" y="170.907576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="217.902515" y="199.131576" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="163.143678" y="227.355576" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="chart-detail-rotation-2">
     <path d="M 387.271052 39.383736 
 L 418.449904 39.383736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 111.283376 67.607736 
 L 131.338115 67.607736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 160.950191 95.831736 
 L 178.733104 95.831736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 219.155936 124.055736 
 L 241.247485 124.055736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 254.486746 152.279736 
 L 277.753376 152.279736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 154.448068 180.503736 
 L 175.207856 180.503736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 222.211151 208.727736 
 L 241.952534 208.727736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 105.016271 236.951736 
 L 149.042689 236.951736 
-" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#pf7d498e466)" style="fill: none; stroke: #f4f3f0"/>
    </g>
    <g id="chart-detail-rotation-0">
     <g clip-path="url(#pf7d498e466)">
-     <use xlink:href="#m4a33422399" x="387.271052" y="39.383736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="111.283376" y="67.607736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="160.950191" y="95.831736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="219.155936" y="124.055736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="254.486746" y="152.279736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="154.448068" y="180.503736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="222.211151" y="208.727736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="105.016271" y="236.951736" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="387.271052" y="39.383736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="111.283376" y="67.607736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="160.950191" y="95.831736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="219.155936" y="124.055736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="254.486746" y="152.279736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="154.448068" y="180.503736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="222.211151" y="208.727736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="105.016271" y="236.951736" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="chart-detail-rotation-1">
     <g clip-path="url(#pf7d498e466)">
-     <use xlink:href="#m4a33422399" x="418.449904" y="39.383736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="131.338115" y="67.607736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="178.733104" y="95.831736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="241.247485" y="124.055736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="277.753376" y="152.279736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="175.207856" y="180.503736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="241.952534" y="208.727736" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="149.042689" y="236.951736" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="418.449904" y="39.383736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="131.338115" y="67.607736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="178.733104" y="95.831736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="241.247485" y="124.055736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="277.753376" y="152.279736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="175.207856" y="180.503736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="241.952534" y="208.727736" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="149.042689" y="236.951736" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="patch_3">
     <path d="M 63.105 246.265656 
 L 462.633 246.265656 
-" style="fill: none; stroke: #c3c9d1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #6b6a70; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="chart-detail-translation-label-0">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="341.756195" y="31.653514" transform="rotate(-0 341.756195 31.653514)">33.02%</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="341.756195" y="31.653514" transform="rotate(-0 341.756195 31.653514)">33.02%</text>
    </g>
    <g id="chart-detail-translation-label-1">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="128.987951" y="59.821186" transform="rotate(-0 128.987951 59.821186)">6.37%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="128.987951" y="59.821186" transform="rotate(-0 128.987951 59.821186)">6.37%</text>
    </g>
    <g id="chart-detail-translation-label-2">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="161.498562" y="88.045186" transform="rotate(-0 161.498562 88.045186)">10.55%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="161.498562" y="88.045186" transform="rotate(-0 161.498562 88.045186)">10.55%</text>
    </g>
    <g id="chart-detail-translation-label-3">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="216.179061" y="116.269186" transform="rotate(-0 216.179061 116.269186)">17.41%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="216.179061" y="116.269186" transform="rotate(-0 216.179061 116.269186)">17.41%</text>
    </g>
    <g id="chart-detail-translation-label-4">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="254.330068" y="144.493186" transform="rotate(-0 254.330068 144.493186)">22.05%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="254.330068" y="144.493186" transform="rotate(-0 254.330068 144.493186)">22.05%</text>
    </g>
    <g id="chart-detail-translation-label-5">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="165.102148" y="172.717186" transform="rotate(-0 165.102148 172.717186)">10.92%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="165.102148" y="172.717186" transform="rotate(-0 165.102148 172.717186)">10.92%</text>
    </g>
    <g id="chart-detail-translation-label-6">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="222.602845" y="200.941186" transform="rotate(-0 222.602845 200.941186)">18.29%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="222.602845" y="200.941186" transform="rotate(-0 222.602845 200.941186)">18.29%</text>
    </g>
    <g id="chart-detail-translation-label-7">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="167.844007" y="229.165186" transform="rotate(-0 167.844007 229.165186)">10.84%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="167.844007" y="229.165186" transform="rotate(-0 167.844007 229.165186)">10.84%</text>
    </g>
    <g id="chart-detail-rotation-label-0">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="423.150233" y="41.249674" transform="rotate(-0 423.150233 41.249674)">43.42%</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="423.150233" y="41.249674" transform="rotate(-0 423.150233 41.249674)">43.42%</text>
    </g>
    <g id="chart-detail-rotation-label-1">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="136.038445" y="69.417346" transform="rotate(-0 136.038445 69.417346)">7.46%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="136.038445" y="69.417346" transform="rotate(-0 136.038445 69.417346)">7.46%</text>
    </g>
    <g id="chart-detail-rotation-label-2">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="183.433433" y="97.641346" transform="rotate(-0 183.433433 97.641346)">13.64%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="183.433433" y="97.641346" transform="rotate(-0 183.433433 97.641346)">13.64%</text>
    </g>
    <g id="chart-detail-rotation-label-3">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="245.947814" y="125.865346" transform="rotate(-0 245.947814 125.865346)">21.38%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="245.947814" y="125.865346" transform="rotate(-0 245.947814 125.865346)">21.38%</text>
    </g>
    <g id="chart-detail-rotation-label-4">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="282.453706" y="154.089346" transform="rotate(-0 282.453706 154.089346)">25.95%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="282.453706" y="154.089346" transform="rotate(-0 282.453706 154.089346)">25.95%</text>
    </g>
    <g id="chart-detail-rotation-label-5">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="179.908186" y="182.313346" transform="rotate(-0 179.908186 182.313346)">13.03%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="179.908186" y="182.313346" transform="rotate(-0 179.908186 182.313346)">13.03%</text>
    </g>
    <g id="chart-detail-rotation-label-6">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="246.652864" y="210.537346" transform="rotate(-0 246.652864 210.537346)">21.63%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="246.652864" y="210.537346" transform="rotate(-0 246.652864 210.537346)">21.63%</text>
    </g>
    <g id="chart-detail-rotation-label-7">
-    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="153.743019" y="238.761346" transform="rotate(-0 153.743019 238.761346)">8.17%</text>
+    <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="153.743019" y="238.761346" transform="rotate(-0 153.743019 238.761346)">8.17%</text>
    </g>
    <g id="legend_1">
     <g id="patch_4">
@@ -450,10 +450,10 @@ L 75.705 9.238437
 L 75.705 4.338437 
 L 65.905 4.338437 
 z
-" style="fill: #3f5876"/>
+" style="fill: #3b8bff"/>
     </g>
     <g id="text_16">
-     <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="81.305" y="9.238437" transform="rotate(-0 81.305 9.238437)">Translational</text>
+     <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="81.305" y="9.238437" transform="rotate(-0 81.305 9.238437)">Translational</text>
     </g>
     <g id="patch_5">
      <path d="M 134.453594 9.238437 
@@ -461,10 +461,10 @@ L 144.253594 9.238437
 L 144.253594 4.338437 
 L 134.453594 4.338437 
 z
-" style="fill: #778daa"/>
+" style="fill: #2a66c8"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b434e" x="149.853594" y="9.238437" transform="rotate(-0 149.853594 9.238437)">Rotational</text>
+     <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #f4f3f0" x="149.853594" y="9.238437" transform="rotate(-0 149.853594 9.238437)">Rotational</text>
     </g>
    </g>
   </g>

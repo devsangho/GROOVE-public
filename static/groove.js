@@ -1,4 +1,4 @@
-/* GROOVE project page: page chrome (design.paper.md, DETOX reference), stat-band
+/* GROOVE project page: page chrome, headline-number
    mosaic, and the paired raw / GROOVE trial walls. Every number on the page comes from the manuscript. */
 (function () {
   'use strict';
@@ -38,7 +38,7 @@
     const box = document.getElementById('mosaic'); if (!box) return;
     const io = new IntersectionObserver(es => es.forEach(e => {
       const v = e.target;
-      if (e.isIntersecting && !document.hidden) { if (!v.src) v.src = v.dataset.src; if (!RM) v.play().catch(() => {}); }
+      if (e.isIntersecting && !document.hidden) { if (RM) v.preload = 'metadata'; if (!v.src) v.src = v.dataset.src; if (!RM) v.play().catch(() => {}); }
       else v.pause();
     }), { rootMargin: '250px' });
     for (let i = 0; i < 60; i++) {
@@ -61,6 +61,7 @@
 
 /* ---------- Video wall: 50 paired side-by-side trials ---------- */
 (function(){
+  const RM = matchMedia('(prefers-reduced-motion: reduce)');
   const M = window.VIDEO_WALL;
   const wall = document.getElementById('wall');
   if (!M || !wall) return;
@@ -97,8 +98,8 @@
     t.el.style.display = show ? '' : 'none';
     if (!show){ t.v.pause(); return; }
     if (visible){
-      if (!t.loaded){ t.v.src=srcFor(t.item); t.loaded=true; }
-      t.v.play().catch(()=>{});
+      if (!t.loaded){ if (RM.matches) t.v.preload='metadata'; t.v.src=srcFor(t.item); t.loaded=true; }
+      if (!RM.matches) t.v.play().catch(()=>{});   // reduced motion: still first frame, opens with controls
     } else t.v.pause();
   }
   const visSet=new Set();
@@ -143,6 +144,17 @@
     lbv.pause(); lbv.removeAttribute('src'); lbv.load();
   }
   tiles.forEach(t=>t.el.addEventListener('click', ()=>openLb(t)));
+  // Shared by both walls: tiles act as buttons, focus moves into the lightbox and back.
+  let back=null;
+  new MutationObserver(()=>{
+    if (lb.classList.contains('open')){ back=document.activeElement; document.getElementById('lb-close').focus(); }
+    else if (back){ back.focus(); back=null; }
+  }).observe(lb, {attributes:true, attributeFilter:['class']});
+  lb.addEventListener('keydown', e=>{
+    if (e.key!=='Tab') return;
+    const f=[document.getElementById('lb-close'), lbv], i=f.indexOf(document.activeElement);
+    if (e.shiftKey ? i<=0 : i===f.length-1){ e.preventDefault(); f[e.shiftKey?f.length-1:0].focus(); }
+  });
   document.getElementById('lb-close').addEventListener('click', closeLb);
   lb.addEventListener('click', e=>{ if(e.target===lb) closeLb(); });
   window.addEventListener('keydown', e=>{ if(e.key==='Escape' && lb.classList.contains('open')) closeLb(); });
@@ -150,6 +162,7 @@
 
 /* ---------- Simulation wall: replayed LIBERO pairs ---------- */
 (function(){
+  const RM = matchMedia('(prefers-reduced-motion: reduce)');
   const M = window.SIM_WALL;
   const wall = document.getElementById('sim-wall');
   if (!wall) return;
@@ -198,8 +211,8 @@
     t.el.style.display = show ? '' : 'none';
     if (!show){ t.v.pause(); return; }
     if (visible){
-      if (!t.loaded){ t.v.src=srcFor(t.it); t.loaded=true; }
-      t.v.play().catch(()=>{});
+      if (!t.loaded){ if (RM.matches) t.v.preload='metadata'; t.v.src=srcFor(t.it); t.loaded=true; }
+      if (!RM.matches) t.v.play().catch(()=>{});   // reduced motion: still first frame, opens with controls
     } else t.v.pause();
   }
   const io=new IntersectionObserver(es=>{
@@ -244,7 +257,28 @@
     btn.addEventListener('click',()=>{
       const open = wall.classList.toggle('collapsed') === false;
       btn.textContent = open ? 'Show fewer' : more;
-      if (!open) wall.scrollIntoView({block:'start', behavior:'smooth'});
+      if (!open) wall.scrollIntoView({block:'start', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
     });
+  });
+})();
+
+/* ---------- Video tiles are keyboard operable; tiles clipped by a collapsed wall are skipped ---------- */
+(function(){
+  document.querySelectorAll('.wall').forEach(wall=>{
+    const tiles=[...wall.querySelectorAll('.tile')];
+    tiles.forEach(t=>{
+      t.setAttribute('role','button');
+      t.setAttribute('aria-label','Enlarge: '+t.querySelector('video').getAttribute('aria-label')+'. Raw '+t.querySelector('.okmark.l').textContent.toLowerCase()+', GROOVE '+t.querySelector('.okmark.r').textContent.toLowerCase());
+      t.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); t.click(); } });
+    });
+    const sync=()=>{
+      const cut=wall.classList.contains('collapsed') ? wall.clientHeight-60 : Infinity;
+      const tops=tiles.map(t=>t.offsetTop-wall.offsetTop+(wall.offsetParent===tiles[0].offsetParent?0:wall.offsetTop));
+      tiles.forEach((t,i)=>{ t.tabIndex = tops[i]+t.offsetHeight/2<cut ? 0 : -1; });
+    };
+    new ResizeObserver(sync).observe(wall);
+    new MutationObserver(sync).observe(wall,{attributes:true,attributeFilter:['class']});
+    wall.closest('section').addEventListener('click',()=>setTimeout(sync,0));
+    sync();
   });
 })();

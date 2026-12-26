@@ -10,7 +10,7 @@
 <link rel="alternate" type="text/markdown" href="llms.txt" title="Plain-text summary for language models">
 <link rel="manifest" href="site.webmanifest">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
-<meta name="theme-color" content="#f4f5f2">
+<meta name="theme-color" content="#070708">
 <meta name="keywords" content="GROOVE, VLA jerk, VLA jerk reduction, vision-language-action, robot motion smoothness, action chunking, trajectory smoothing, robot manipulation, LIBERO, UR5e, quadratic programming, POSTECH">
 
 <!-- Open Graph -->
@@ -34,7 +34,7 @@
 <meta property="og:video:width" content="1280">
 <meta property="og:video:height" content="720">
 <meta property="article:published_time" content="2026-09-12">
-<meta property="article:modified_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-12-26">
 <meta property="article:author" content="Sangho Yun">
 
 <!-- Twitter Card -->
@@ -63,17 +63,16 @@
 <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.13695">
 <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2609.13695">
 
-<link rel="icon" href="favicon.ico?v=20261129a" sizes="48x48">
-<link rel="icon" type="image/svg+xml" href="static/icon.svg?v=20261129a">
-<link rel="icon" type="image/png" sizes="32x32" href="static/icon_32.png?v=20261129a">
-<link rel="icon" type="image/png" sizes="192x192" href="static/icon_192.png?v=20261129a">
-<link rel="apple-touch-icon" href="static/icon_180.png?v=20261129a">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="icon" href="favicon.ico?v=20261226a" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="static/icon.svg?v=20261226a">
+<link rel="icon" type="image/png" sizes="32x32" href="static/icon_32.png?v=20261226a">
+<link rel="icon" type="image/png" sizes="192x192" href="static/icon_192.png?v=20261226a">
+<link rel="apple-touch-icon" href="static/icon_180.png?v=20261226a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="static/groove.css?v=20261129a">
-<link rel="stylesheet" href="static/method_abc.css?v=20261129a">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/groove.css?v=20261226a">
+<link rel="stylesheet" href="static/method_abc.css?v=20261226a">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -98,7 +97,7 @@
    },
    "primaryImageOfPage": "https://devsangho.github.io/GROOVE-public/static/og.jpg",
    "inLanguage": "en",
-   "dateModified": "2026-11-25"
+   "dateModified": "2026-12-26"
   },
   {
    "@type": "ScholarlyArticle",
@@ -293,7 +292,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="GROOVE, back to top"><img src="static/icon.svg?v=20261129a" alt="" width="26" height="26">GROOVE <small>arXiv 2609.13695</small></a>
+    <a class="logo" href="#top" aria-label="GROOVE, back to top"><img src="static/icon.svg?v=20261226a" alt="" width="26" height="26">GROOVE <small>arXiv 2609.13695</small></a>
     <nav class="site-nav" aria-label="Sections">
       <a href="#problem">Problem</a>
       <a href="#overview">Overview</a>
@@ -309,15 +308,14 @@
 </header>
 
 <main id="top">
-<div class="hero">
+<div class="hero" id="hero">
   <div class="wrap">
-    <div class="hero-copy">
-      <h1 class="brand-hero" aria-label="GROOVE: Geometry-Guided Reduction of Operational-Space Jerk in VLA Execution"><span aria-hidden="true"><img class="brand-icon" src="static/icon.svg?v=20261129a" alt="" width="64" height="64">GROOVE</span></h1>
+      <h1 class="brand-hero" aria-label="GROOVE: Geometry-Guided Reduction of Operational-Space Jerk in VLA Execution"><span aria-hidden="true"><img class="brand-icon" src="static/icon.svg?v=20261226a" alt="" width="64" height="64">GROOVE</span></h1>
+      <div class="hero-copy">
+      <div>
       <p class="full-title">Geometry-Guided Reduction of Operational-Space Jerk in VLA Execution</p>
-     <div>
         <p class="authors"><span><a href="https://www.devsangho.com" target="_blank" rel="noopener">Sangho Yun</a><sup>1</sup></span>, <span>Minsoo Kim<sup>2</sup></span>, <span>Minwoo Cho<sup>1</sup></span>, and <span>Hwanjo Yu<sup>1,2</sup></span></p>
         <p class="affil"><img src="static/postech_emblem.png" alt="POSTECH emblem">POSTECH, <a href="https://sites.google.com/view/postechdi" target="_blank" rel="noopener">DI Lab</a></p>
-        <p class="affil-details"><sup>1</sup>Department of Computer Science and Engineering · <sup>2</sup>Graduate School of Artificial Intelligence<br>POSTECH, Pohang, South Korea · Correspondence: <a href="mailto:hwanjoyu@postech.ac.kr">Hwanjo Yu</a></p>
       </div>
       <div class="btn-row">
         <a class="btn primary" id="paper-link" href="https://arxiv.org/abs/2609.13695" target="_blank" rel="noopener">Paper · arXiv <span class="arr" aria-hidden="true">↗</span></a>
@@ -325,55 +323,40 @@
         <button class="btn disabled" id="code-link" type="button" disabled>Code (soon)</button>
         <a class="btn" href="#bibtex">BibTeX</a>
       </div>
-      <div>
+      </div>
+  </div>
+  <figure class="scene">
+    <div class="scene-bar">
+      <span class="k-a"><i></i>Raw VLA</span>
+      <span class="k-o"><i></i>+ GROOVE</span>
+      <button class="pill-btn" id="hero-toggle" type="button">Pause</button>
+    </div>
+    <canvas id="hero-scene" role="img" aria-label="Schematic. The raw 3D path of a synthetic chunk with one box at every timestamp, cycling through the cube and thirteen directional boxes, with the GROOVE path the solver computed for each."></canvas>
+    <div class="family" id="hero-family" aria-hidden="true"></div>
+    <figcaption>Schematic: GROOVE solver output on a synthetic chunk. The lines between sections trace the recorded LIBERO pair in Fig. 4(b) of the paper.</figcaption>
+  </figure>
+  <div class="wrap hero-foot">
+        <p class="affil-details"><sup>1</sup>Department of Computer Science and Engineering · <sup>2</sup>Graduate School of Artificial Intelligence<br>POSTECH, Pohang, South Korea · Correspondence: <a href="mailto:hwanjoyu@postech.ac.kr">Hwanjo Yu</a></p>
         <p class="notes">This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.</p>
-        <p class="notes" style="margin-top:8px">Animations marked <em>schematic</em> illustrate the mechanism. Every number on this page comes from the manuscript, and the UR5e telemetry, trial videos, and LIBERO replays are recorded data.</p>
-      </div>
-    </div>
-
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 540 540" fill="none">
-        <g class="orbit"><ellipse cx="270" cy="270" rx="250" ry="118" stroke="#778daa" stroke-opacity=".45" transform="rotate(-24 270 270)"/></g>
-        <g class="orbit slow"><ellipse cx="270" cy="270" rx="214" ry="70" stroke="#778daa" stroke-opacity=".28" stroke-dasharray="2 6" transform="rotate(18 270 270)"/></g>
-        <g stroke="#69717c" stroke-width="1.2" stroke-dasharray="2 3">
-          <line x1="190" y1="120" x2="190" y2="400"/><line x1="320" y1="120" x2="320" y2="400"/>
-        </g>
-        <polyline points="60,330 84,302 100,318 124,280 142,296 166,252 190,268 194,214 214,236 238,196 256,214 282,170 300,188 320,150 326,212 348,190 370,214 394,176 414,196 440,160 462,178 482,148"
-          stroke="#e68670" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round"/>
-        <path class="path-ours" pathLength="1" d="M60,330 C110,300 140,270 190,244 S280,196 320,180 S430,176 482,150"
-          stroke="#3f5876" stroke-width="2.4" stroke-linecap="round"/>
-        <circle class="ring" cx="190" cy="244" r="6" stroke="#3f5876"/>
-        <circle class="ring d2" cx="320" cy="180" r="6" stroke="#3f5876"/>
-        <circle class="ring d3" cx="482" cy="150" r="6" stroke="#3f5876"/>
-        <circle cx="60" cy="330" r="4.5" fill="#10141b"/>
-        <circle cx="190" cy="244" r="5" fill="#ffffff" stroke="#3f5876" stroke-width="2"/>
-        <circle cx="320" cy="180" r="5" fill="#ffffff" stroke="#3f5876" stroke-width="2"/>
-        <circle cx="482" cy="150" r="5" fill="#ffffff" stroke="#3f5876" stroke-width="2"/>
-      </svg>
-      <div class="art-card">
-        <span class="k-a"><i></i>raw chunked VLA path</span>
-        <span class="k-o"><i></i>+ GROOVE</span>
-        <span class="k-q"><i></i>delivered command</span>
-      </div>
-    </div>
+        <p class="notes">Animations marked <em>schematic</em> illustrate the mechanism. Every number on this page comes from the manuscript, and the UR5e telemetry, trial videos, and LIBERO replays are recorded data.</p>
   </div>
 </div>
 
 <div class="stat-band night">
-  <div class="mosaic" id="mosaic" aria-hidden="true"></div>
-  <div class="mosaic-shade" aria-hidden="true"></div>
   <div class="wrap">
     <div class="stat-row">
-      <div class="stat"><span class="idx">01 · LIBERO</span><span class="big">&minus;<span data-count="33.02" data-dec="2">33.02</span><small>%</small></span><span class="lbl">Translational EEF jerk<br><em>vs raw, 400-episode LIBERO holdout</em></span></div>
-      <div class="stat"><span class="idx">02 · LIBERO</span><span class="big">&minus;<span data-count="43.42" data-dec="2">43.42</span><small>%</small></span><span class="lbl">Rotational EEF jerk<br><em>vs raw, 400-episode LIBERO holdout</em></span></div>
-      <div class="stat"><span class="idx">03 · COST</span><span class="big"><span data-count="0">0</span></span><span class="lbl">Additional VLA calls<br><em>vs raw execution, no retraining</em></span></div>
-      <div class="stat"><span class="idx">04 · UR5E</span><span class="big">&minus;<span data-count="16.39" data-dec="2">16.39</span><small>%</small></span><span class="lbl">Translational TCP jerk (rotational &minus;19.49%)<br><em>vs raw, 50 matched UR5e pairs</em></span></div>
+      <div class="stat xl"><span class="idx">01 · LIBERO</span><span class="big">&minus;<span data-count="33.02" data-dec="2">33.02</span><small>%</small></span><span class="lbl">Translational EEF jerk<br><em>vs raw, 400-episode LIBERO holdout</em></span><span class="pair" aria-hidden="true"><i class="pr"></i><i class="pg" style="width:66.98%"></i></span></div>
+      <div class="stat xl"><span class="idx">02 · LIBERO</span><span class="big">&minus;<span data-count="43.42" data-dec="2">43.42</span><small>%</small></span><span class="lbl">Rotational EEF jerk<br><em>vs raw, 400-episode LIBERO holdout</em></span><span class="pair" aria-hidden="true"><i class="pr"></i><i class="pg" style="width:56.58%"></i></span></div>
+      <div class="stat md"><span class="idx">03 · COST</span><span class="big"><span data-count="0">0</span></span><span class="lbl">Additional VLA calls<br><em>vs raw execution, no retraining</em></span></div>
+      <div class="stat md"><span class="idx">04 · UR5E</span><span class="big">&minus;<span data-count="16.39" data-dec="2">16.39</span><small>%</small></span><span class="lbl">Translational TCP jerk (rotational &minus;19.49%)<br><em>vs raw, 50 matched UR5e pairs</em></span><span class="pair" aria-hidden="true"><i class="pr"></i><i class="pg" style="width:83.61%"></i></span></div>
     </div>
   </div>
+  <div class="mosaic" id="mosaic" aria-hidden="true"></div>
 </div>
 
 <!-- 01 Problem -->
 <section id="problem">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -394,7 +377,8 @@
 </section>
 
 <!-- 02 Overview -->
-<section class="tint" id="overview">
+<section id="overview">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -416,6 +400,7 @@
 
 <!-- 03 Method -->
 <section id="method">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -441,8 +426,8 @@
 </section>
 
 <!-- 04 Key idea (night) -->
-<section class="night" id="key-idea">
-  <div class="beam" aria-hidden="true"></div>
+<section id="key-idea">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -461,6 +446,7 @@
 
 <!-- 05 Videos -->
 <section id="videos">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -496,7 +482,8 @@
 </section>
 
 <!-- 06 Results -->
-<section class="tint" id="results">
+<section id="results">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -510,7 +497,7 @@
       <div class="chart-card">
         <div class="chart-title"><b>Executed-EEF jerk reduction from raw</b><span>% · 95% CI · 400 episodes per method</span></div>
         <div class="chart-scroll" data-animate-chart tabindex="0" role="region" aria-label="LIBERO comparison chart, scroll horizontally on small screens">
-          <img src="static/charts/comparators.svg?v=20261129a" width="619" height="361" alt="Executed-EEF jerk reduction from raw with 95% confidence intervals. GROOVE: 33.02% translational and 43.42% rotational. All eight regulator settings are listed in the table below.">
+          <img src="static/charts/comparators.svg?v=20261226a" width="619" height="361" alt="Executed-EEF jerk reduction from raw with 95% confidence intervals. GROOVE: 33.02% translational and 43.42% rotational. All eight regulator settings are listed in the table below.">
         </div>
       </div>
       <div class="chart-actions"><span class="schematic-tag measured-tag">measured · LIBERO</span><button class="chart-replay pill-btn" type="button" aria-label="Replay LIBERO chart animation" hidden>↻ Replay</button></div>
@@ -536,7 +523,7 @@
         </div>
       </div>
       <div class="reveal">
-        <p class="note" style="margin-top:0">Each query predicts H = 10 commands and delivers C = 5. Whiskers and brackets show task-clustered 95% CIs.
+        <p class="note">Each query predicts H = 10 commands and delivers C = 5. Whiskers and brackets show task-clustered 95% CIs.
           Jerk reductions are relative to raw execution. Success changes by +2.00&nbsp;percentage points [&minus;0.25,&nbsp;4.50] for GROOVE vs raw.
           Query and command budgets are shared across methods. Runtime and realized path deviation are measured separately.</p>
       </div>
@@ -546,6 +533,7 @@
 
 <!-- 07 Hardware -->
 <section id="hardware">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -559,7 +547,7 @@
       <div class="chart-card">
         <div class="chart-title"><b>Full-trial reduction from raw</b><span>% · 95% CI · 50 matched pairs</span></div>
         <div class="chart-scroll physical-chart" data-animate-chart tabindex="0" role="region" aria-label="UR5e reduction chart, scroll horizontally on small screens">
-          <img src="static/charts/physical.svg?v=20261129a" width="634" height="219" alt="Full-trial reductions with 95% confidence intervals: translational TCP jerk 16.39%, rotational TCP jerk 19.49%, TCP travel 6.89%, joint acceleration 15.07%, and joint-current slew 29.09%.">
+          <img src="static/charts/physical.svg?v=20261226a" width="634" height="219" alt="Full-trial reductions with 95% confidence intervals: translational TCP jerk 16.39%, rotational TCP jerk 19.49%, TCP travel 6.89%, joint acceleration 15.07%, and joint-current slew 29.09%.">
         </div>
       </div>
       <div class="chart-actions"><span class="schematic-tag measured-tag">measured · UR5e 125&nbsp;Hz</span><button class="chart-replay pill-btn" type="button" aria-label="Replay UR5e chart animation" hidden>↻ Replay</button></div>
@@ -592,6 +580,7 @@
 
 <!-- 08 FAQ -->
 <section id="faq">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -613,7 +602,8 @@
 </section>
 
 <!-- 09 Abstract -->
-<section class="tint" id="abstract">
+<section id="abstract">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap abstract">
     <div class="reveal">
       <div class="label"><span class="no">09</span>Abstract</div>
@@ -650,6 +640,7 @@
 
 <!-- 10 BibTeX -->
 <section id="bibtex">
+  <div class="groove-line" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec-head single reveal">
       <div>
@@ -681,12 +672,14 @@
   <div class="lb-bar"><span class="lb-title" id="lb-title"></span><span>raw left · groove right · 4&times; speed</span></div>
 </div>
 
-<script src="static/method_abc_data.js?v=20261129a"></script>
-<script src="static/method_abc.js?v=20261129a"></script>
-<script src="static/chart_animation.js?v=20261129a" defer></script>
-<script src="static/videos/manifest.js?v=20261129a"></script>
-<script src="static/videos/sim/manifest.js?v=20261129a"></script>
-<script src="static/groove.js?v=20261129a"></script>
+<script src="static/method_abc_data.js?v=20261226a"></script>
+<script src="static/groove_geometry.js?v=20261226a"></script>
+<script src="static/groove_hero.js?v=20261226a"></script>
+<script src="static/method_abc.js?v=20261226a"></script>
+<script src="static/chart_animation.js?v=20261226a" defer></script>
+<script src="static/videos/manifest.js?v=20261226a"></script>
+<script src="static/videos/sim/manifest.js?v=20261226a"></script>
+<script src="static/groove.js?v=20261226a"></script>
 
 <footer class="site-footer" id="acknowledgments">
   <div class="wrap">

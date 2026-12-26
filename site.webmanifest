@@ -3,8 +3,8 @@
   "short_name": "GROOVE",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f5f2",
-  "theme_color": "#f4f5f2",
+  "background_color": "#070708",
+  "theme_color": "#070708",
   "icons": [
     {
       "src": "static/icon_192.png",

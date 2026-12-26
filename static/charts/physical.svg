@@ -25,7 +25,7 @@ L 475.33425 164.281406
 L 475.33425 0 
 L 0 0 
 z
-" style="fill: #ffffff"/>
+" style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
@@ -34,97 +34,97 @@ L 473.89425 140.04
 L 473.89425 1.44 
 L 74.36625 1.44 
 z
-" style="fill: #ffffff"/>
+" style="fill: none"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <path d="M 74.36625 140.04 
 L 74.36625 1.44 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #ff3b30; stroke-width: 1.4; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="74.36625" y="150.038438" transform="rotate(-0 74.36625 150.038438)">0</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; font-weight: 700; fill: #ff7a72" x="74.36625" y="150.038438" transform="rotate(-0 74.36625 150.038438)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
       <path d="M 161.220163 140.04 
 L 161.220163 1.44 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="161.220163" y="150.038438" transform="rotate(-0 161.220163 150.038438)">10</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="161.220163" y="150.038438" transform="rotate(-0 161.220163 150.038438)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
       <path d="M 248.074076 140.04 
 L 248.074076 1.44 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="248.074076" y="150.038438" transform="rotate(-0 248.074076 150.038438)">20</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="248.074076" y="150.038438" transform="rotate(-0 248.074076 150.038438)">20</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
       <path d="M 334.927989 140.04 
 L 334.927989 1.44 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="334.927989" y="150.038438" transform="rotate(-0 334.927989 150.038438)">30</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="334.927989" y="150.038438" transform="rotate(-0 334.927989 150.038438)">30</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
       <path d="M 421.781902 140.04 
 L 421.781902 1.44 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #e6e8eb; stroke-width: 0.65; stroke-linecap: square"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #2a2a2f; stroke-width: 0.65; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #69717c" x="421.781902" y="150.038438" transform="rotate(-0 421.781902 150.038438)">40</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #b4b3ae" x="421.781902" y="150.038438" transform="rotate(-0 421.781902 150.038438)">40</text>
      </g>
     </g>
     <g id="text_6">
-     <text style="font-size: 8px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #3b434e" x="274.13025" y="161.265156" transform="rotate(-0 274.13025 161.265156)">Full-trial reduction from raw (%) · 95% CI · 50 matched pairs</text>
+     <text style="font-size: 8px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: middle; fill: #f4f3f0" x="274.13025" y="161.265156" transform="rotate(-0 274.13025 161.265156)">Full-trial reduction from raw (%) · 95% CI · 50 matched pairs</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_11"/>
      <g id="text_7">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="69.36625" y="17.298281" transform="rotate(-0 69.36625 17.298281)">Translational TCP jerk</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="69.36625" y="17.298281" transform="rotate(-0 69.36625 17.298281)">Translational TCP jerk</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_12"/>
      <g id="text_8">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="69.36625" y="45.298281" transform="rotate(-0 69.36625 45.298281)">Rotational TCP jerk</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="69.36625" y="45.298281" transform="rotate(-0 69.36625 45.298281)">Rotational TCP jerk</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_13"/>
      <g id="text_9">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="69.36625" y="73.239219" transform="rotate(-0 69.36625 73.239219)">TCP travel</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="69.36625" y="73.239219" transform="rotate(-0 69.36625 73.239219)">TCP travel</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_14"/>
      <g id="text_10">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="69.36625" y="101.239219" transform="rotate(-0 69.36625 101.239219)">Joint acceleration</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="69.36625" y="101.239219" transform="rotate(-0 69.36625 101.239219)">Joint acceleration</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_15"/>
      <g id="text_11">
-      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #69717c" x="69.36625" y="129.239219" transform="rotate(-0 69.36625 129.239219)">Joint-current slew</text>
+      <text style="font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: end; fill: #b4b3ae" x="69.36625" y="129.239219" transform="rotate(-0 69.36625 129.239219)">Joint-current slew</text>
      </g>
     </g>
    </g>
@@ -134,7 +134,7 @@ L 216.719813 7.74
 L 216.719813 21.74 
 L 74.36625 21.74 
 z
-" clip-path="url(#p43cf3da9bf)" style="fill: #3f5876"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-bar-physical-1">
     <path d="M 74.36625 35.74 
@@ -142,7 +142,7 @@ L 243.644527 35.74
 L 243.644527 49.74 
 L 74.36625 49.74 
 z
-" clip-path="url(#p43cf3da9bf)" style="fill: #3f5876"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-bar-physical-2">
     <path d="M 74.36625 63.74 
@@ -150,7 +150,7 @@ L 134.208596 63.74
 L 134.208596 77.74 
 L 74.36625 77.74 
 z
-" clip-path="url(#p43cf3da9bf)" style="fill: #3f5876"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-bar-physical-3">
     <path d="M 74.36625 91.74 
@@ -158,7 +158,7 @@ L 205.255097 91.74
 L 205.255097 105.74 
 L 74.36625 105.74 
 z
-" clip-path="url(#p43cf3da9bf)" style="fill: #3f5876"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-bar-physical-4">
     <path d="M 74.36625 119.74 
@@ -166,67 +166,67 @@ L 327.024283 119.74
 L 327.024283 133.74 
 L 74.36625 133.74 
 z
-" clip-path="url(#p43cf3da9bf)" style="fill: #3f5876"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: #3b8bff"/>
    </g>
    <g id="chart-detail-physical-2">
     <path d="M 175.377351 14.74 
 L 252.764187 14.74 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 219.7597 42.74 
 L 265.010589 42.74 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 76.36389 70.74 
 L 185.018135 70.74 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 157.659153 98.74 
 L 243.991942 98.74 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #f4f3f0"/>
     <path d="M 310.956309 126.74 
 L 342.05001 126.74 
-" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #3b434e"/>
+" clip-path="url(#p43cf3da9bf)" style="fill: none; stroke: #f4f3f0"/>
    </g>
    <g id="chart-detail-physical-0">
     <defs>
      <path id="m4a33422399" d="M 0 3 
 L 0 -3 
-" style="stroke: #3b434e"/>
+" style="stroke: #f4f3f0"/>
     </defs>
     <g clip-path="url(#p43cf3da9bf)">
-     <use xlink:href="#m4a33422399" x="175.377351" y="14.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="219.7597" y="42.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="76.36389" y="70.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="157.659153" y="98.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="310.956309" y="126.74" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="175.377351" y="14.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="219.7597" y="42.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="76.36389" y="70.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="157.659153" y="98.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="310.956309" y="126.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="chart-detail-physical-1">
     <g clip-path="url(#p43cf3da9bf)">
-     <use xlink:href="#m4a33422399" x="252.764187" y="14.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="265.010589" y="42.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="185.018135" y="70.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="243.991942" y="98.74" style="fill: #1f77b4; stroke: #3b434e"/>
-     <use xlink:href="#m4a33422399" x="342.05001" y="126.74" style="fill: #1f77b4; stroke: #3b434e"/>
+     <use xlink:href="#m4a33422399" x="252.764187" y="14.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="265.010589" y="42.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="185.018135" y="70.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="243.991942" y="98.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
+     <use xlink:href="#m4a33422399" x="342.05001" y="126.74" style="fill: #1f77b4; stroke: #f4f3f0"/>
     </g>
    </g>
    <g id="patch_3">
     <path d="M 74.36625 140.04 
 L 473.89425 140.04 
-" style="fill: none; stroke: #c3c9d1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #6b6a70; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="chart-detail-physical-label-0">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="257.975422" y="16.665" transform="rotate(-0 257.975422 16.665)">16.39%  [11.63, 20.54]</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="257.975422" y="16.665" transform="rotate(-0 257.975422 16.665)">16.39%  [11.63, 20.54]</text>
    </g>
    <g id="chart-detail-physical-label-1">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="270.221824" y="44.665" transform="rotate(-0 270.221824 44.665)">19.49%  [16.74, 21.95]</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="270.221824" y="44.665" transform="rotate(-0 270.221824 44.665)">19.49%  [16.74, 21.95]</text>
    </g>
    <g id="chart-detail-physical-label-2">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="190.22937" y="72.665" transform="rotate(-0 190.22937 72.665)">6.89%  [0.23, 12.74]</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="190.22937" y="72.665" transform="rotate(-0 190.22937 72.665)">6.89%  [0.23, 12.74]</text>
    </g>
    <g id="chart-detail-physical-label-3">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="249.203177" y="100.665" transform="rotate(-0 249.203177 100.665)">15.07%  [9.59, 19.53]</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="249.203177" y="100.665" transform="rotate(-0 249.203177 100.665)">15.07%  [9.59, 19.53]</text>
    </g>
    <g id="chart-detail-physical-label-4">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3f5876" x="347.261245" y="128.665" transform="rotate(-0 347.261245 128.665)">29.09%  [27.24, 30.82]</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica Neue', 'Helvetica', 'Nimbus Sans', 'TeX Gyre Heros', 'Arial', sans-serif; text-anchor: start; fill: #3b8bff" x="347.261245" y="128.665" transform="rotate(-0 347.261245 128.665)">29.09%  [27.24, 30.82]</text>
    </g>
   </g>
  </g>

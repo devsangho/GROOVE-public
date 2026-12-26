@@ -4,15 +4,16 @@
   const D=window.GROOVE_ABC_DATA, root=document.getElementById('groove-abc');
   if(!D||!root)return;
   const names=['cube','x','y','z','xy+','xy−','xz+','xz−','yz+','yz−','xyz+++','xyz++−','xyz+−+','xyz+−−'];
-  const colors={background:'#0e141c',text:'#f2f4f7',muted:'#9aa6b5',grid:'#263140',
-    raw:'#f09a82',reference:'#c9d1dc',solution:'#97aecc',box:'#778daa',
-    highlight:'#f7d8ca',history:'#c9d1dc',eligible:'#778daa',rejected:'#69717c',suffix:'#8b939e'};
+  const colors={background:'#0c0c0e',text:'#f4f3f0',muted:'#a5a4a0',grid:'#26262b',
+    raw:'#ff3b30',reference:'#d6d5d1',solution:'#3b8bff',box:'#8d8c91',
+    highlight:'#ffffff',history:'#d6d5d1',eligible:'#3b8bff',rejected:'#6b6a70',suffix:'#8d8c91'};
+  const family=k=>k===0?'cube':k<4?'axis':k<10?'face diagonal':'body diagonal';
   const stageNames=['A · Construct bounds','B · Generate candidates','C · Select and execute'];
   const starts=[0,28,56], total=70;
   root.innerHTML=`<div class="abc-tabs" role="group" aria-label="Method stage">${stageNames.map((x,i)=>`<button type="button" data-stage="${i}" aria-pressed="${i===0}">${x}</button>`).join('')}</div>
-    <div class="abc-main"><div class="abc-scene"><canvas class="abc-canvas" aria-label="Rotatable 3D view of time-indexed action-path bounds" tabindex="0"></canvas><span class="abc-hint">drag to rotate · scroll to zoom · arrows change k</span></div>
+    <div class="abc-main"><div class="abc-bank"><div class="abc-bank-head" aria-hidden="true"><span>k</span><span>Setting</span><span>P/P₀</span></div><div class="abc-tracks" role="group" aria-label="Constraint setting k">${D.candidates.map((c,k)=>`<button type="button" data-k="${k}" title="k=${k}: ${names[k]}" aria-label="k = ${k}, ${names[k]}, ${family(k)}, jerk score ${c.P_over_P0.toFixed(2)} of the cube" aria-pressed="${k===0}"><span class="tk">${k}</span><span class="tn">${names[k]}${k?`<small>${family(k)}</small>`:''}</span><span class="tp">${c.P_over_P0.toFixed(2)}</span></button>`).join('')}</div></div><div class="abc-scene"><canvas class="abc-canvas" aria-label="Rotatable 3D view of time-indexed action-path bounds" tabindex="0"></canvas><span class="abc-hint">drag to rotate · scroll to zoom · arrows change k</span></div>
     <aside class="abc-sidebar"><div class="abc-kicker"></div><h3 class="abc-title"></h3><p class="abc-description"></p><div class="abc-equation"></div><div class="abc-stats"></div><table class="abc-rank" aria-label="Computed committed-prefix scores for all fourteen candidates"></table></aside></div>
-    <div class="abc-controls"><div class="abc-bank" role="group" aria-label="Constraint setting k">${D.candidates.map((c,k)=>`<button type="button" data-k="${k}" title="k=${k}: ${names[k]}" aria-pressed="${k===0}">${k}</button>`).join('')}</div><div class="abc-nav"><button type="button" data-action="prev" aria-label="Previous candidate">←</button><button type="button" data-action="play">Play A → B → C</button><button type="button" data-action="next" aria-label="Next candidate">→</button><button type="button" data-action="reset">Reset view</button></div></div>
+    <div class="abc-controls"><div class="abc-nav"><button type="button" data-action="prev" aria-label="Previous candidate">←</button><button type="button" data-action="play">Play A → B → C</button><button type="button" data-action="next" aria-label="Next candidate">→</button><button type="button" data-action="reset">Reset view</button></div></div>
     <div class="abc-bottom"><label class="abc-time">Inspect timestamp <input type="range" min="0" max="${D.H-1}" value="3" step="1" aria-label="Highlighted timestamp"><output>t = 3</output></label><span>One k applies to all ${D.H} timestamps.</span></div>
     <p class="abc-caption" aria-live="polite"></p><p class="abc-scope">Synthetic chunk · H = ${D.H}, C = ${D.C} · actual QP outputs · normalized translation coordinates · gripper unchanged</p>`;
   const $=x=>root.querySelector(x), canvas=$('.abc-canvas'), ctx=canvas.getContext('2d');
@@ -22,9 +23,7 @@
   const add=(a,b)=>a.map((v,i)=>v+b[i]), mul=(a,b)=>a.map(v=>v*b);
   const dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0);
   const norm=a=>Math.hypot(...a);
-  const corners=(p,c)=>{const v=[];for(const x of [-1,1])for(const y of [-1,1])for(const z of [-1,1])v.push(p.map((v,r)=>v+[x,y,z].reduce((s,sign,j)=>s+sign*c.half_widths[j]*c.basis[r][j],0)));return v;};
-  const edges=[[0,1],[0,2],[0,4],[1,3],[1,5],[2,3],[2,6],[3,7],[4,5],[4,6],[5,7],[6,7]];
-  const faces=[[0,1,3,2],[4,5,7,6],[0,1,5,4],[2,3,7,6],[0,2,6,4],[1,3,7,5]];
+  const {corners,edges,faces}=window.GROOVE_GEOMETRY;
   const allVertices=D.candidates.flatMap(c=>D.raw_path.flatMap(p=>corners(p,c))).concat(D.history_path);
   const lo=[0,1,2].map(a=>Math.min(...allVertices.map(p=>p[a]))), hi=[0,1,2].map(a=>Math.max(...allVertices.map(p=>p[a])));
   const center=lo.map((v,i)=>(v+hi[i])/2);
@@ -145,7 +144,7 @@
       $('.abc-caption').textContent=S.phase<.57?'C · Keep candidates within 1.5× cube deviation that improve the jerk score. Always retain the cube.':S.phase<.8?`C · Choose k=${D.selected_k}, the eligible chunk with the lowest jerk score.`:`C · Deliver the first ${D.C} commands. Use delivered history and a new observation at the next replan.`;
     }
   }
-  function render(){updateUI();scene();}
+  function render(){updateUI();scene();root.style.setProperty('--track',S.automated&&S.stage<2?S.fraction.toFixed(3):'1');}
   function setFrame(time){
     S.time=Math.max(0,Math.min(total-1e-5,time));S.automated=true;
     if(S.time<56){S.stage=S.time<28?0:1;const local=S.time-starts[S.stage];S.k=Math.min(13,Math.floor(local/2));S.fraction=local/2-S.k;S.phase=0;S.t=S.stage===0?Math.min(D.H-1,Math.floor(S.fraction/.42*D.H)):3;}
@@ -176,5 +175,5 @@
     getState:()=>({...S,boxCount,validCandidates:D.candidates.length,selectedK:D.selected_k}),
     getVertices:(k,t)=>corners(D.raw_path[t],D.candidates[k]),duration:total};
   render();
-  if(root.dataset.autoplay==='true')play();
+  if(root.dataset.autoplay==='true'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)play();
 })();
