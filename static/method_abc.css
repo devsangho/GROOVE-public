@@ -2,25 +2,25 @@
 .abc-viewer{
   --abc-line:#2c2c30; --abc-panel:#0c0c0e; --abc-text:#f4f3f0; --abc-muted:#a5a4a0; --abc-blue:#7fb3ff;
   color:var(--abc-text); font-family:var(--font); line-height:1.4; color-scheme:dark;
-  margin-inline:calc(var(--pad)*-1); border-top:1px solid var(--abc-line);
+  --pad:16px; border:1px solid var(--abc-line); padding-bottom:14px;
 }
 .abc-viewer *{box-sizing:border-box}
 .abc-viewer button{font:inherit; color:inherit; cursor:pointer; background:none; border:0; border-radius:0}
 .abc-viewer button:focus-visible,.abc-viewer input:focus-visible,.abc-canvas:focus-visible{outline:2px solid #fff; outline-offset:-3px}
 
 .abc-tabs{display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid var(--abc-line)}
-.abc-tabs button{padding:18px var(--pad); text-align:left; font-size:clamp(14px,1.5vw,21px); font-weight:750; font-stretch:115%; letter-spacing:-.01em; color:var(--abc-muted); border-right:1px solid var(--abc-line)}
+.abc-tabs button{padding:11px var(--pad); text-align:left; font-size:clamp(13.5px,1.2vw,16px); font-weight:750; font-stretch:115%; letter-spacing:-.01em; color:var(--abc-muted); border-right:1px solid var(--abc-line)}
 .abc-tabs button:last-child{border-right:0}
 .abc-tabs button:hover{color:#fff}
 .abc-viewer .abc-tabs button[aria-pressed=true]{color:#070708; background:#f4f3f0}
 
-.abc-main{display:grid; grid-template-columns:minmax(250px,300px) minmax(0,1fr) 320px}
+.abc-main{display:grid; grid-template-columns:minmax(225px,250px) minmax(0,1fr) 285px}
 .abc-bank{border-right:1px solid var(--abc-line)}
 .abc-bank-head,.abc-tracks button{display:grid; grid-template-columns:30px 1fr auto; gap:10px; align-items:baseline; width:100%; padding:0 var(--pad); text-align:left}
-.abc-bank-head{padding-block:9px; font-size:12px; color:var(--abc-muted); border-bottom:1px solid var(--abc-line)}
-.abc-tracks button{position:relative; height:41px; align-items:center; border-bottom:1px solid #1b1b1e; font-variant-numeric:tabular-nums}
+.abc-bank-head{padding-block:6px; font-size:12px; color:var(--abc-muted); border-bottom:1px solid var(--abc-line)}
+.abc-tracks button{position:relative; height:32px; align-items:center; border-bottom:1px solid #1b1b1e; font-variant-numeric:tabular-nums}
 .abc-tracks .tk{font-size:13px; color:var(--abc-muted)}
-.abc-tracks .tn{font-size:16px; font-weight:700; font-stretch:112%; white-space:nowrap}
+.abc-tracks .tn{font-size:14px; font-weight:700; font-stretch:112%; white-space:nowrap}
 .abc-tracks .tn small{margin-left:9px; font-size:12px; font-weight:400; font-stretch:100%; color:var(--abc-muted)}
 .abc-tracks .tp{font-size:13px; color:var(--abc-muted)}
 .abc-tracks button:hover{background:#161619}
@@ -29,19 +29,19 @@
 .abc-tracks button[aria-pressed=true]::after{content:""; position:absolute; left:0; right:0; bottom:-1px; height:3px; background:#f4f3f0; transform-origin:0 50%; transform:scaleX(var(--track,1))}
 
 .abc-scene{position:relative; min-width:0; background:#0c0c0e}
-.abc-canvas{display:block; width:100%; height:100%; min-height:608px; touch-action:none; cursor:grab}
+.abc-canvas{display:block; width:100%; height:100%; min-height:476px; touch-action:none; cursor:grab}
 .abc-canvas:active{cursor:grabbing}
 .abc-hint{position:absolute; top:65px; left:18px; font-size:12px; color:var(--abc-muted); pointer-events:none}
-.abc-sidebar{padding:20px; border-left:1px solid var(--abc-line); min-width:0}
+.abc-sidebar{padding:14px 16px; border-left:1px solid var(--abc-line); min-width:0}
 .abc-kicker{color:var(--abc-blue); font-size:12.5px; font-weight:600}
-.abc-title{font-size:25px; font-weight:800; font-stretch:115%; letter-spacing:-.02em; line-height:1.1; margin:8px 0 12px; color:#fff}
-.abc-description{font-size:14px; line-height:1.5; margin:0 0 13px; color:#d6d5d1; min-height:62px}
-.abc-equation{font-size:13.5px; line-height:1.6; padding:10px 0; border-block:1px solid var(--abc-line); white-space:pre-line; margin:0 0 12px}
+.abc-title{font-size:20px; font-weight:800; font-stretch:115%; letter-spacing:-.02em; line-height:1.1; margin:5px 0 8px; color:#fff}
+.abc-description{font-size:13.5px; line-height:1.45; margin:0 0 9px; color:#d6d5d1}
+.abc-equation{font-size:13px; line-height:1.5; padding:7px 0; border-block:1px solid var(--abc-line); white-space:pre-line; margin:0 0 8px}
 .abc-equation[hidden],.abc-stats[hidden],.abc-rank[hidden]{display:none}
-.abc-stats{font-size:13px; color:var(--abc-muted); line-height:1.6}
+.abc-stats{font-size:13px; color:var(--abc-muted); line-height:1.42}
 .abc-stats strong{color:var(--abc-text)}
 .abc-rank{width:100%; border-collapse:collapse; font-size:12.5px; line-height:1.1; font-variant-numeric:tabular-nums}
-.abc-rank th,.abc-rank td{text-align:right; border-bottom:1px solid var(--abc-line); padding:7px 3px; white-space:nowrap}
+.abc-rank th,.abc-rank td{text-align:right; border-bottom:1px solid var(--abc-line); padding:5px 3px; white-space:nowrap}
 .abc-rank th{font-weight:500; color:var(--abc-muted)}
 .abc-rank th:first-child,.abc-rank td:first-child{text-align:left}
 .abc-rank tr.eligible{color:#f4f3f0}
@@ -50,14 +50,14 @@
 
 .abc-controls{border-top:1px solid var(--abc-line)}
 .abc-nav{display:flex; flex-wrap:wrap; border-bottom:1px solid var(--abc-line)}
-.abc-nav button{min-height:52px; padding:0 24px; font-size:15px; font-weight:700; border-right:1px solid var(--abc-line)}
+.abc-nav button{min-height:40px; padding:0 18px; font-size:14px; font-weight:700; border-right:1px solid var(--abc-line)}
 .abc-nav button:first-child{padding-inline:var(--pad)}
 .abc-nav button:hover{background:#f4f3f0; color:#070708}
 .abc-bottom{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 20px; padding:14px var(--pad) 0; font-size:13px; color:var(--abc-muted)}
 .abc-time{display:flex; flex-wrap:wrap; align-items:center; gap:10px}
 .abc-time input{width:170px; accent-color:#f4f3f0}
 .abc-time output{min-width:34px; color:#fff}
-.abc-caption{margin:12px 0 0; padding-inline:var(--pad); font-size:16px; font-weight:600; color:#f4f3f0; min-height:24px}
+.abc-caption{margin:8px 0 0; padding-inline:var(--pad); font-size:14.5px; font-weight:600; color:#f4f3f0; min-height:24px}
 .abc-scope{font-size:12.5px; color:var(--abc-muted); margin:8px 0 0; padding-inline:var(--pad)}
 
 @media(max-width:1180px){
