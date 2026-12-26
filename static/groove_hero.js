@@ -36,7 +36,7 @@
     const reach = [YAW - SWAY, YAW, YAW + SWAY].flatMap(y => { const P = camera(y, PITCH); return shape.flatMap(s => D.raw_path.flatMap(r => s.map(c => P([c[0] + r[0] - 1.44, c[1] + r[1], c[2] + r[2]]))).concat([P([-1.44, 0, 0])])); });
     const lim = [0, 1].map(i => [Math.min(...reach.map(p => p[i])), Math.max(...reach.map(p => p[i]))]);
     const order = [...C.keys(), D.selected_k], hold = order.map((_, i) => i === C.length ? 3.2 : .95), total = hold.reduce((a, b) => a + b);
-    let W = 0, H = 0, active = -1, clock = motion.matches ? total - hold[C.length] : 0;
+    let W = 0, H = 0, active = -1, clock = motion.matches ? 2 * total - hold[C.length] : 0;   // still frame: selected setting, camera at a clear angle
 
     function draw() {
       if (!W) return;
